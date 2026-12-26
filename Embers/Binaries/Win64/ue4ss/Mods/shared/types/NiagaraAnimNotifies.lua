@@ -1,0 +1,24 @@
+---@meta
+
+---@class UAnimNotifyState_TimedNiagaraEffect : UAnimNotifyState
+---@field Template UNiagaraSystem
+---@field SocketName FName
+---@field LocationOffset FVector
+---@field RotationOffset FRotator
+---@field bDestroyAtEnd boolean
+local UAnimNotifyState_TimedNiagaraEffect = {}
+
+
+
+---@class UAnimNotify_PlayNiagaraEffect : UAnimNotify
+---@field Template UNiagaraSystem
+---@field LocationOffset FVector
+---@field RotationOffset FRotator
+---@field Scale FVector
+---@field Attached boolean
+---@field SocketName FName
+local UAnimNotify_PlayNiagaraEffect = {}
+
+function UAnimNotify_PlayNiagaraEffect:GetSpawnedEffect() end
+
+

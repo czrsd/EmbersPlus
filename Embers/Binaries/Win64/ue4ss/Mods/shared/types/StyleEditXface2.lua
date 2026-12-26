@@ -1,0 +1,185 @@
+---@meta
+
+---@class UStyleEditXface2_C : UUserWidget
+---@field UberGraphFrame FPointerToUberGraphFrame
+---@field AnimPeek UWidgetAnimation
+---@field AnimOut UWidgetAnimation
+---@field AnimIn UWidgetAnimation
+---@field Button_BackSide UButton
+---@field Button_Save UButton
+---@field CheckBox_InheritNotes UCheckBox
+---@field ExpandableArea_121 UExpandableArea
+---@field ExpandableArea_148 UExpandableArea
+---@field ExpandableEmbers UExpandableArea
+---@field ExpandableKeys UExpandableArea
+---@field ExpandableNotes UExpandableArea
+---@field ExpandedMenuItem_EmbrAmount UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrColor UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrDrag UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrEmitterSize UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrEmitterSpiral UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrEmitterSSpeed UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrGlow UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrGravity UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrLife UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrLRandom UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrPhysicsFactor UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrSize UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrSRandom UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrTScale UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrTSpeed UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrTurbulenceStrength UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrVelocity UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrVRandom UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrVResponse UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_EmbrVSpread UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_KeysColors UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_KeysEdge UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_KeysGlow UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_KeysNoise UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_NoteColors UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_NoteEdge UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_NoteEdgePercent UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_NoteGlow UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_NoteNoise UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_NoteRoundness UStyleExpandedMenuItem_C
+---@field ExpandedMenuItem_NoteTint UStyleExpandedMenuItem_C
+---@field Image_1 UImage
+---@field Image_2 UImage
+---@field Image_149 UImage
+---@field Image_220 UImage
+---@field Image_BackBridge UImage
+---@field Image_BackBridgeShadow UImage
+---@field Image_Background UImage
+---@field Image_BodyEmberBG UImage
+---@field Image_BodyKeysBG UImage
+---@field Image_BodyNotesBG UImage
+---@field Image_HeaderEmbers UImage
+---@field Image_HeaderKeys UImage
+---@field Image_HeaderNotes UImage
+---@field ImageTag UTextBlock
+---@field MenuMaster UScrollBox
+---@field TextEdit_StyleTitle UEditableTextBox
+---@field VBox UVerticalBox
+---@field Vertical_KeysGroup UVerticalBox
+---@field VerticalBox_EmberBody UVerticalBox
+---@field VerticalBox_NotesBody UVerticalBox
+---@field ExpandablesWid TArray<UWidget>
+---@field ActiveExpandable UExpandableArea
+---@field TicksSinceDroppedDown int32
+---@field Expandables TArray<UExpandableArea>
+---@field SpacerSpace float
+---@field StyleInitial FStyle
+---@field StyleWorking FStyle
+---@field SSetName FString
+---@field Closed FStyleEditXface2_CClosed
+---@field ['History States'] TArray<FStyle>
+---@field ['History Index'] int32
+local UStyleEditXface2_C = {}
+
+---@param Style FStyle
+function UStyleEditXface2_C:PrintStyle(Style) end
+---@param In FStyle
+---@param Out FStyle
+function UStyleEditXface2_C:StylePass(In, Out) end
+---@param Particular FParticular
+UStyleEditXface2_C['Load Embr'] = function(self, Particular) end
+---@param KeysSettings FKeysSettings
+UStyleEditXface2_C['Load Keys'] = function(self, KeysSettings) end
+---@param NoteSettings FNoteSettings
+UStyleEditXface2_C['Load Notes'] = function(self, NoteSettings) end
+---@param Style FStyle
+UStyleEditXface2_C['Load Style'] = function(self, Style) end
+function UStyleEditXface2_C:Finished_5FD41F1D4396F169A520D99633ED342B() end
+function UStyleEditXface2_C:Finished_5FD41F1D4396F169A520D99635DFFE27() end
+function UStyleEditXface2_C:Finished_5FD41F1D4396F169A520D9962C809244() end
+function UStyleEditXface2_C:Finished_5FD41F1D4396F169A520D9962AECAC7B() end
+---@param MyGeometry FGeometry
+---@param InDeltaTime float
+function UStyleEditXface2_C:Tick(MyGeometry, InDeltaTime) end
+---@param colors TArray<FLinearColor>
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrColor_K2Node_ComponentBoundEvent_0_OnCommitColors__DelegateSignature(colors) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrAmount_K2Node_ComponentBoundEvent_1_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrGlow_K2Node_ComponentBoundEvent_3_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrGravity_K2Node_ComponentBoundEvent_4_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrLife_K2Node_ComponentBoundEvent_5_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrLRandom_K2Node_ComponentBoundEvent_6_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrSize_K2Node_ComponentBoundEvent_8_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrSRandom_K2Node_ComponentBoundEvent_9_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrVelocity_K2Node_ComponentBoundEvent_10_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrVRandom_K2Node_ComponentBoundEvent_11_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrVResponse_K2Node_ComponentBoundEvent_22_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrVSpread_K2Node_ComponentBoundEvent_23_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrDrag_K2Node_ComponentBoundEvent_2_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrEmitterSize_K2Node_ComponentBoundEvent_14_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrEmitterSpiral_K2Node_ComponentBoundEvent_15_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrEmitterSSpeed_K2Node_ComponentBoundEvent_16_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrPhysicsFactor_K2Node_ComponentBoundEvent_17_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrTScale_K2Node_ComponentBoundEvent_18_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrTSpeed_K2Node_ComponentBoundEvent_19_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_EmbrTurbulenceStrength_K2Node_ComponentBoundEvent_20_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_KeysEdge_K2Node_ComponentBoundEvent_18_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_KeysGlow_K2Node_ComponentBoundEvent_19_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_KeysNoise_K2Node_ComponentBoundEvent_20_OnEdit__DelegateSignature(Value) end
+---@param colors TArray<FLinearColor>
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_KeysColors_K2Node_ComponentBoundEvent_0_OnEditColors__DelegateSignature(colors) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_NoteNoise_K2Node_ComponentBoundEvent_2_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_NoteEdge_K2Node_ComponentBoundEvent_7_OnEdit__DelegateSignature(Value) end
+---@param colors TArray<FLinearColor>
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_NoteColors_K2Node_ComponentBoundEvent_11_OnEditColors__DelegateSignature(colors) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_NoteTint_K2Node_ComponentBoundEvent_9_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_NoteGlow_K2Node_ComponentBoundEvent_10_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_NoteEdgePercent_K2Node_ComponentBoundEvent_1_OnEdit__DelegateSignature(Value) end
+---@param Value float
+function UStyleEditXface2_C:BndEvt__ExpandedMenuItem_NoteRoundness_K2Node_ComponentBoundEvent_3_OnEdit__DelegateSignature(Value) end
+function UStyleEditXface2_C:Construct() end
+---@param Area UExpandableArea
+---@param bIsExpanded boolean
+function UStyleEditXface2_C:ItemExpanded(Area, bIsExpanded) end
+---@param bIsChecked boolean
+function UStyleEditXface2_C:BndEvt__CheckBox_67_K2Node_ComponentBoundEvent_0_OnCheckBoxComponentStateChanged__DelegateSignature(bIsChecked) end
+---@param Area UExpandableArea
+---@param bIsExpanded boolean
+function UStyleEditXface2_C:BndEvt__ExpandableKeys_K2Node_ComponentBoundEvent_1_OnExpandableAreaExpansionChanged__DelegateSignature(Area, bIsExpanded) end
+---@param IsDesignTime boolean
+function UStyleEditXface2_C:PreConstruct(IsDesignTime) end
+function UStyleEditXface2_C:BndEvt__Button_115_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature() end
+function UStyleEditXface2_C:BndEvt__Button_115_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature() end
+function UStyleEditXface2_C:BndEvt__Button_BackSide_K2Node_ComponentBoundEvent_3_OnButtonClickedEvent__DelegateSignature() end
+function UStyleEditXface2_C:BndEvt__Button_Save_K2Node_ComponentBoundEvent_6_OnButtonClickedEvent__DelegateSignature() end
+---@param text FText
+function UStyleEditXface2_C:BndEvt__TextEdit_StyleTitle_K2Node_ComponentBoundEvent_7_OnEditableTextBoxChangedEvent__DelegateSignature(text) end
+function UStyleEditXface2_C:YesEvent() end
+function UStyleEditXface2_C:CustomEvent() end
+---@param EntryPoint int32
+function UStyleEditXface2_C:ExecuteUbergraph_StyleEditXface2(EntryPoint) end
+function UStyleEditXface2_C:Closed__DelegateSignature() end
+
+
